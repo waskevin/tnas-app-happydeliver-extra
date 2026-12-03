@@ -1,0 +1,8 @@
+services:
+  app:
+    image: happydomain/happydeliver:1.3.0
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/var/lib/happydeliver
+    restart: unless-stopped
